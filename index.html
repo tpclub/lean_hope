@@ -45,10 +45,15 @@ nav a:hover{color:var(--heading)}
 .hero::before{content:"";position:absolute;left:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;background:#3b63d4;opacity:.12}
 .hero::after{content:"";position:absolute;right:-100px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--orange);opacity:.28}
 .hero .wrap{position:relative;z-index:1}
-.tag{color:var(--tagc);font-weight:700;font-size:17px;margin:0 0 14px}
-.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,8vw,84px);line-height:1.12;margin:0 0 22px}
-.hero h1 sup{color:var(--gold);font-size:.5em;margin-left:4px}
-.hero p.lead{max-width:34em;font-size:19px;margin:0 0 32px;opacity:.92}
+.tag{color:var(--tagc);font-weight:700;font-size:14px;margin:0 0 6px}
+.hero h1.brand{margin:0 0 22px;display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+.brand .ko{font-family:var(--serif);font-weight:900;font-size:clamp(100px,27vw,250px);letter-spacing:-.05em;line-height:.95;color:#10265f}
+.brand .en{font-family:var(--serif);font-weight:600;font-size:clamp(26px,7.5vw,68px);letter-spacing:.3em;color:var(--heading);margin-top:8px}
+.pitch{font-size:16px;font-weight:500;color:var(--muted);margin:0 0 6px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .ko{color:#fff}}
+:root[data-theme="dark"] .brand .ko{color:#fff}
+.brand sup{color:var(--gold);font-size:.4em;vertical-align:top;position:relative;top:-.1em;margin-left:2px;letter-spacing:0}
+.hero p.lead{max-width:34em;font-size:15px;color:var(--muted);margin:0 0 28px}
 .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--orange);color:var(--on-orange);margin-right:10px}
 .btn.ghost{background:transparent;border:2px solid var(--hero-text);color:var(--hero-text)}
 section{padding:72px 0}
@@ -103,7 +108,8 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center;backgr
 <main id="top">
 <div class="hero"><div class="wrap">
   <p class="tag">Lean &amp; Hope · 기대어 함께, 기대를 품고</p>
-  <h1>목사님의 걸음에<br>기대<sup>+</sup> project가<br>함께하겠습니다</h1>
+  <h1 class="brand"><span class="ko">기대<sup>+</sup></span><span class="en">PROJECT</span></h1>
+  <p class="pitch">목사님의 걸음에 기대 project가 함께하겠습니다</p>
   <p class="lead">혼자서 다 짊어지려 하지 않으셔도 괜찮습니다. 지역의 내일에 새로운 기대를 품고자 하는 마음만 있다면 충분합니다.</p>
   <a class="btn" href="#lonely">활동 보기</a><a class="btn ghost" href="#contact">참여 문의</a>
 </div></div>
@@ -179,7 +185,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center;backgr
 <section id="contact" class="join"><div class="wrap">
   <h2>함께 기대를 품어주세요</h2>
   <p>교단을 넘어 이웃의 곁으로, 목회자가 함께 세우는 지역 사회 공헌입니다.</p>
-  <div class="contact"><a href="tel:01022223333">문의 010-2222-3333</a><a href="https://www.lean_hope.co.kr">www.lean_hope.co.kr</a></div>
+  <div class="contact"><a href="tel:01022223333">문의 010-2222-3333</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">Lean &amp; Hope · 기대어 함께, 기대를 품고 · 기대 project</div></footer>
