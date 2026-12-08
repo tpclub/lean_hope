@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>기대 project | Lean &amp; Hope</title>
+<meta name="claude:search" content="기대 project의 공식 홈페이지. 교단의 경계를 넘어 목회자가 연대해 고독사 예방, 지역사회 돌봄, 사회이슈 대응 활동을 소개하고 참여를 안내합니다. 남색과 주황색 톤의 한국어 비영리 협력 프로젝트 소개 페이지이며, 목회자 연합 단체와 문의 정보가 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#10265f; --orange:#fcb040; --gold:#b8955a;
+  --bg:#fffefb; --surface:#ffffff; --text:#1d2433; --muted:#5a6475; --line:#efe9db; --tagc:#2f55b8;
+  --hero-bg:#ffffff; --hero-text:#1d2433; --on-orange:#10265f; --heading:#1d2433; --soft:#f2f7ff; --warm:#fff8e6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --serif:"Noto Serif KR","Batang",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b1430; --surface:#14214a; --text:#eef0f6; --muted:#aab3cc; --line:#27366a;
+    --hero-bg:#081027; --heading:#ffffff; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b1430; --surface:#14214a; --text:#eef0f6; --muted:#aab3cc; --line:#27366a;
+  --hero-bg:#081027; --heading:#ffffff; color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hero-text:#eef0f6;--soft:#101c40;--warm:#14214a;--tagc:#fcb040}}
+:root[data-theme="dark"]{--hero-text:#eef0f6;--soft:#101c40;--warm:#14214a;--tagc:#fcb040}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.75;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-weight:900;font-size:22px;color:var(--heading);text-decoration:none}
+.logo i{font-style:normal;color:var(--gold)}
+nav{display:flex;gap:20px;font-size:15px;font-weight:500;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--heading)}
+.hero{background:linear-gradient(180deg,var(--warm),var(--hero-bg));color:var(--hero-text);padding:84px 0 96px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;background:#3b63d4;opacity:.12}
+.hero::after{content:"";position:absolute;right:-100px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--orange);opacity:.28}
+.hero .wrap{position:relative;z-index:1}
+.tag{color:var(--tagc);font-weight:700;font-size:17px;margin:0 0 14px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,8vw,84px);line-height:1.12;margin:0 0 22px}
+.hero h1 sup{color:var(--gold);font-size:.5em;margin-left:4px}
+.hero p.lead{max-width:34em;font-size:19px;margin:0 0 32px;opacity:.92}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--orange);color:var(--on-orange);margin-right:10px}
+.btn.ghost{background:transparent;border:2px solid var(--hero-text);color:var(--hero-text)}
+section{padding:72px 0}
+h2{font-family:var(--serif);font-size:clamp(26px,4vw,38px);color:var(--heading);margin:0 0 6px;line-height:1.3}
+.sub{color:var(--muted);margin:0 0 30px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro strong{color:var(--heading)}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.key{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:18px;padding:20px 14px;text-align:center}
+.key b{display:block;font-size:19px;color:var(--heading)}
+.key span{font-size:14px;color:var(--muted)}
+.orange{background:var(--warm);color:var(--text)}
+.orange h2{color:var(--heading)}
+.orange .sub{color:var(--muted)}
+.act{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
+.list{list-style:none;margin:0;padding:0;counter-reset:n}
+.list li{counter-increment:n;display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}
+.list li::before{content:counter(n);flex:none;width:28px;height:28px;border-radius:50%;background:#3b63d4;color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.list small{display:block;font-weight:400;opacity:.8}
+.panel{background:var(--surface);color:var(--text);border-radius:22px;padding:28px}
+.panel h3{margin:0 0 4px;font-size:21px;color:var(--heading)}
+.panel .list li{border-color:var(--line)}
+.panel .list li::before{background:var(--orange);color:var(--navy)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid #3b63d4;border-radius:22px;padding:30px}
+.card h3{font-family:var(--serif);font-size:24px;margin:0 0 4px;color:var(--heading)}
+.card .list li{border-color:var(--line)}
+.card .list li::before{background:var(--orange);color:var(--navy)}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.partner{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:16px 18px;text-align:center;font-weight:700;color:var(--heading);font-size:15px}
+.partner small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.join{background:linear-gradient(180deg,var(--bg),var(--soft));color:var(--text);text-align:center}
+.join h2{color:var(--heading);font-weight:900}
+.join p{max-width:30em;margin:12px auto 28px;opacity:.9}
+.contact{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact a{background:var(--orange);color:var(--navy);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none}
+footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center;background:var(--bg)}
+@media (max-width:760px){
+  .intro,.act,.cols{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .hero{padding:60px 0 80px}
+  nav{gap:14px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">기대<i>+</i> project</a>
+  <nav><a href="#about">소개</a><a href="#lonely">고독사예방</a><a href="#care">돌봄·대응</a><a href="#partners">연합단체</a><a href="#contact">문의</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <p class="tag">Lean &amp; Hope · 기대어 함께, 기대를 품고</p>
+  <h1>목사님의 걸음에<br>기대<sup>+</sup> project가<br>함께하겠습니다</h1>
+  <p class="lead">혼자서 다 짊어지려 하지 않으셔도 괜찮습니다. 지역의 내일에 새로운 기대를 품고자 하는 마음만 있다면 충분합니다.</p>
+  <a class="btn" href="#lonely">활동 보기</a><a class="btn ghost" href="#contact">참여 문의</a>
+</div></div>
+
+<section id="about"><div class="wrap intro">
+  <div>
+    <h2>기대 project는</h2>
+    <p class="sub">교단의 경계를 넘어 이웃의 곁으로</p>
+    <p>교단의 경계를 넘어 <strong>목회자가 연대</strong>하고, 지역사회와 함께 이웃의 아픔을 돌보며 <strong>희망을 만들어가는 목회자 협력 프로젝트</strong>입니다.</p>
+    <p>교회와 지역사회, 다양한 기관이 함께 생명존중과 돌봄, 회복과 나눔, 그리고 지속 가능한 지역 공동체를 세웁니다.</p>
+  </div>
+  <div class="keys">
+    <div class="key"><b>만남</b><span>대화와 교류,<br>찾아가는 만남</span></div>
+    <div class="key"><b>관계</b><span>정기 활동으로<br>지속적인 활동</span></div>
+    <div class="key"><b>지속성</b><span>목회자 연합, 복지기관 연계로 지속 지원</span></div>
+  </div>
+</div></section>
+
+<section id="lonely" class="orange"><div class="wrap act">
+  <div>
+    <h2>고독사예방 캠페인</h2>
+    <p class="sub">노인·장년·청년 고독사 예방</p>
+    <ol class="list">
+      <li>찾아가는 봉사활동 지원</li>
+      <li>무료 장수사진 촬영 지원 (출장)</li>
+      <li>고립·은둔 청년 회복 캠페인</li>
+      <li>건강 마음돌봄 체험 프로그램 운영<small>건강강의, 컬러·그림테라피 등</small></li>
+      <li>인권토론회 진행</li>
+    </ol>
+  </div>
+  <div class="panel">
+    <h3>어려운 이웃을 발견하면, 알려주세요!</h3>
+    <p style="color:var(--muted);margin:0 0 18px">홈페이지와 QR을 통해 고독사예방캠페인에 함께 동참해보세요.</p>
+    <a class="btn" href="https://tpclub.github.io/tpc/" target="_blank" rel="noopener" style="margin:0">고독사예방캠페인 동참하기</a>
+  </div>
+</div></section>
+
+<section id="care"><div class="wrap">
+  <div class="cols">
+    <div class="card">
+      <h3>지역사회 돌봄</h3>
+      <p class="sub">교회 공간을 지역에 개방</p>
+      <ol class="list">
+        <li>취약계층 가정방문<small>어르신 취약계층 가정 방문</small></li>
+        <li>장수사진 촬영 지원<small>지역사회기관 방문 출장</small></li>
+        <li>사랑의 도시락 나눔<small>도시락 연탕 김치 나눔</small></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>사회이슈 대응</h3>
+      <p class="sub">지역의 당면 과제에 응답</p>
+      <ol class="list">
+        <li>골목상권 살리기</li>
+        <li>개척교회 행사 지원</li>
+        <li>은퇴목회자 교육 지원<small>AI활용 교육·키오스크 교육</small></li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<section id="partners" style="padding-top:0"><div class="wrap">
+  <h2>연합단체</h2>
+  <p class="sub">귀한 연합의 손길, 희망을 세우는 든든한 뿌리입니다.</p>
+  <div class="partners">
+    <div class="partner">True Pastors Club<small>참된 목회자 클럽</small></div>
+    <div class="partner">생명인권수호 목회자연대</div>
+    <div class="partner">365 기도운동본부</div>
+    <div class="partner">초교파문화교류연대<small>ICEN</small></div>
+    <div class="partner">아가페세계부흥선교회<small>Agape Revival World Mission</small></div>
+  </div>
+</div></section>
+
+<section id="contact" class="join"><div class="wrap">
+  <h2>함께 기대를 품어주세요</h2>
+  <p>교단을 넘어 이웃의 곁으로, 목회자가 함께 세우는 지역 사회 공헌입니다.</p>
+  <div class="contact"><a href="tel:01022223333">문의 010-2222-3333</a><a href="https://www.lean_hope.co.kr">www.lean_hope.co.kr</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">Lean &amp; Hope · 기대어 함께, 기대를 품고 · 기대 project</div></footer>
+</body>
+</html>
